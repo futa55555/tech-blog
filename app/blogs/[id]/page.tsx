@@ -25,7 +25,7 @@ async function BlogContent({ params }: { params: Promise<{ id: string }> }) {
       <Image
         src={blog.eyecatch.url}
         alt={blog.title}
-        width={600}
+        width={500}
         height={300}
       />
       <h2>{blog.title}</h2>
